@@ -1,0 +1,9 @@
+{
+  "case_sensitive": false,
+  "ignore_whitespace": true,
+  "name_field": "",
+  "image_field": "",
+  "restrict_to_note_types": [],
+  "max_matches": 1,
+  "show_correct_side_by_side": true
+}

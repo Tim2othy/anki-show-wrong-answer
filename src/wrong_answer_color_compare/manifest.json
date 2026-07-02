@@ -1,0 +1,9 @@
+{
+  "name": "Wrong Answer Color Compare",
+  "package": "wrong_answer_color_compare",
+  "author": "Tim2othy",
+  "version": "1.0.0",
+  "homepage": "https://github.com/Tim2othy/anki-show-wrong-answer",
+  "conflicts": [],
+  "mod": 0
+}
